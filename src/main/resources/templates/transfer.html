@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Transfer</title>
+</head>
+<body>
+
+<h1>TRANSFER MONEY</h1>
+
+<form action="/transfer" method="post">
+
+    <label>From Account ID:</label>
+    <input type="number" name="fromId">
+
+    <br><br>
+
+    <label>To Account ID:</label>
+    <input type="number" name="toId">
+
+    <br><br>
+
+    <label>Amount:</label>
+    <input type="number" step="0.01" name="amount">
+
+    <br><br>
+
+    <button type="submit">
+        Transfer
+    </button>
+
+</form>
+
+</body>
+</html>
